@@ -1,4 +1,4 @@
-# Okta-Administration
+# Third Party IAM & IGA Administration with Okta
 
 - [Import Users From Entra to Okta]()
 - [Enrollment Provisioning in Okta]()
